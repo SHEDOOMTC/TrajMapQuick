@@ -14,31 +14,10 @@ We have also extended the code to allow for automatic detection of regions with 
 - **Hotspot Annotation:** An RMSF like plot is also generated with the key hotspots highlight for visual confirmation and inspection.
 
 ## **Installation**
-
-### **From Source**
-```bash
-# Clone the repo
-git clone https://github.com/SHEDOOMTC/TrajMapQuick.git && cd TrajMapQuick
-
-# In conda environment with pip
-conda create -n tmq python=3.10 
-conda activate tmq
-conda install -c conda-forge mdtraj
-pip install (-e) .
-
-# In conda environment without pip
-conda env create -f environment.yml
-conda activate tmq
-
-Use tmq --help to see the arguments
-```
-
-### **From PyPI**
 ```bash
 pip install tmquick
 conda install -c conda-forge mdtraj
 ```
-
 
 ## **Usage**
 
@@ -55,7 +34,15 @@ For questions or issues, please contact us @ [Reslar Labs](reslarscience@gmail.c
 
 ## **Citation**
 
-If you use TrajMapQuick, please cite: SHEDOOMTC. (2026). TrajMapQuick: Towards Fast Trajectory Map Analysis and Visualization (v1.0). Zenodo. https://doi.org/10.5281/zenodo.20681061
+@article{Oluyemi_TrajMapQuick_2026,
+  author = {Oluyemi, Wande M. and Adeniyi, Adewumi T. and Eze, Shadrach C.},
+  title = {TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization},
+  journal = {Molecular Informatics},
+  volume = {45},
+  year = {2026},
+  doi = {10.1002/minf.70069},
+  url = {https://doi.org/10.1002/minf.70069}
+}
 
 **Software:**  
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20681061-3C5A99?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.20681061)
