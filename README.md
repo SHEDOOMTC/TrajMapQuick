@@ -35,8 +35,11 @@ Use tmq --help to see the arguments
 
 ### **From PyPI**
 ```bash
-pip install tmquick
+conda create -n tmq python=3.10 
+conda activate tmq
 conda install -c conda-forge mdtraj
+pip install tmquick
+
 ```
 
 ## **Commands**
