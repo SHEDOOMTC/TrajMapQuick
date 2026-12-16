@@ -15,8 +15,10 @@ We have also extended the code to allow for automatic detection of regions with 
 
 ## **Installation**
 ```bash
-pip install tmquick
+conda create -n tmq python=3.10 
+conda activate tmq
 conda install -c conda-forge mdtraj
+pip install tmquick
 ```
 
 ## **Usage**
