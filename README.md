@@ -204,7 +204,15 @@ For questions or issues, please contact us @ [Reslar Labs](reslarscience@gmail.c
 
 ## **Citation**
 
-If you use TrajMapQuick, please cite: SHEDOOMTC. (2026). TrajMapQuick: Towards Fast Trajectory Map Analysis and Visualization (v1.0). Zenodo. https://doi.org/10.5281/zenodo.20681061
+@article{Oluyemi_TrajMapQuick_2026,
+  author = {Oluyemi, Wande M. and Adeniyi, Adewumi T. and Eze, Shadrach C.},
+  title = {TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization},
+  journal = {Molecular Informatics},
+  volume = {45},
+  year = {2026},
+  doi = {10.1002/minf.70069},
+  url = {https://doi.org/10.1002/minf.70069}
+}
 
 
 **Software:**  
