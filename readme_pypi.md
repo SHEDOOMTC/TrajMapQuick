@@ -34,6 +34,7 @@ For questions or issues, please contact us @ [Reslar Labs](reslarscience@gmail.c
 
 ## **Citation**
 
+```bibtex
 @article{Oluyemi_TrajMapQuick_2026,
   author = {Oluyemi, Wande M. and Adeniyi, Adewumi T. and Eze, Shadrach C.},
   title = {TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization},
@@ -43,6 +44,7 @@ For questions or issues, please contact us @ [Reslar Labs](reslarscience@gmail.c
   doi = {10.1002/minf.70069},
   url = {https://doi.org/10.1002/minf.70069}
 }
+```
 
 **Software:**  
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20681061-3C5A99?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.20681061)
