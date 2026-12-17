@@ -37,7 +37,7 @@ def print_final_message(total):
 """Display logo"""
 def main():
     
-        version_parser = argparse.ArgumentParser(prog="tmq", add_help=False)
+    version_parser = argparse.ArgumentParser(prog="tmq", add_help=False)
     version_parser.add_argument(
         "-v", "--version",
         action="version",
