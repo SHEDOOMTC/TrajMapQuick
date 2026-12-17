@@ -265,5 +265,5 @@ def main():
     else:
         parser.print_help()
         print("")
-        print("Cite this as: " + Fore.BLUE + "Oluyemi WM, Adeniyi AT, Eze SC, et al (2026) TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization (v{__version__}). Mol Inform 45:. https://doi.org/10.1002/minf.70069" + Style.RESET_ALL)
+        print("Cite this as: " + Fore.BLUE + f"Oluyemi WM, Adeniyi AT, Eze SC, et al (2026) TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization (v{__version__}). Mol Inform 45:. https://doi.org/10.1002/minf.70069" + Style.RESET_ALL)
         print("")
