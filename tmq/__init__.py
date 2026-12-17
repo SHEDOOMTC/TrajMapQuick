@@ -1,4 +1,15 @@
-__version__ = "1.0"
+"""TrajMapQuick package."""
+
+try:
+    from ._version import version as __version__
+except ImportError:
+    # Fallback when running from source without build
+    from importlib.metadata import version as _pkg_version, PackageNotFoundError
+    try:
+        __version__ = _pkg_version("tmquick")
+    except PackageNotFoundError:
+        __version__ = "0.0.0.dev0"
+
 from .core.traj2pdb import traj2pdb
 from .core.pdb2csv import pdb2csv  
 from .core.trajmap import trajmap
