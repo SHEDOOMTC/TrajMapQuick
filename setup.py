@@ -2,7 +2,8 @@ from setuptools import setup, find_packages
 
 setup(
     name="tmq",
-    version="1.0",
+    use_scm_version={"write_to": "tmq/_version.py", "local_scheme": "no-local-version"},
+    setup_requires=["setuptools_scm"],
     description = "Trajectory map analysis toolkit",
     authors = "Wande M. Oluyemi (PhD), Adeniyi Adewumi (PhD), Shadrach Eze @ ResLaR Labs, Afe Babalola University, Nigeria",
     readme = "README.md",
