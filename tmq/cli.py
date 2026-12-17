@@ -36,6 +36,16 @@ def print_final_message(total):
 
 """Display logo"""
 def main():
+    
+        version_parser = argparse.ArgumentParser(prog="tmq", add_help=False)
+    version_parser.add_argument(
+        "-v", "--version",
+        action="version",
+        version=f"TrajMapQuick {__version__}",
+    )
+    version_parser.parse_known_args() 
+
+
     start_time = time.perf_counter()
     init()
     print(Fore.GREEN + r"""
