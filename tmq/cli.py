@@ -3,6 +3,7 @@
 
 import argparse
 import time
+from . import __version__
 from .commands.traj2pdb_cli import traj2pdb_cli
 from .commands.pdb2csv_cli import pdb2csv_cli  
 from .commands.trajmap_cli import trajmap_cli
@@ -29,7 +30,7 @@ def print_final_message(total):
     )
     print(f"Total computation time: {total:.2f} seconds \n" +
         Fore.MAGENTA +
-        "\nThank you for using TrajMapQuick 1.0 — ResLaR Labs, Afe Babalola University, Ado-Ekiti Nigeria.\n" +
+        f"\nThank you for using TrajMapQuick {__version__} — ResLaR Labs, Afe Babalola University, Ado-Ekiti Nigeria.\n" +
         Style.RESET_ALL)
     
 
@@ -50,7 +51,7 @@ def main():
           
 
           """ + Style.RESET_ALL)
-    print("========== Welcome to TrajMapQuick 1.0 ==========")
+    print(f"========== Welcome to TrajMapQuick {__version__} ==========")
     print("")
     print("Authors : " + Fore.BLUE + "Wande M. Oluyemi, Adeniyi T. Adewumi, Shadrach C. Eze & Stephen C. Nnemolisa @ ResLaR Labs, Afe Babalola University, Ado-Ekiti Nigeria" + Style.RESET_ALL)
     print("")
@@ -75,10 +76,18 @@ def main():
     """
     )
     
+    
     parser.add_argument(
     "-h", "--help",
     action="help",
     help="Show usage information")
+
+    parser.add_argument(
+    "-v", "--version",
+    action="version",
+    version=f"TrajMapQuick {__version__}",
+    help="Show version and exit"
+    )
 
     subparsers = parser.add_subparsers(
         title="Available subcommands",
@@ -182,7 +191,7 @@ def main():
 
 
 
-    """DIFFERENCE SUBCOMMAND"""
+    """AVERAGE SUBCOMMAND"""
     dehot_parser = subparsers.add_parser(
         "average",
         help="Computes average of n matrices and creates the average map: For more, use tmq average --help",
@@ -246,5 +255,5 @@ def main():
     else:
         parser.print_help()
         print("")
-        print("Cite this as: " + Fore.BLUE + "SHEDOOMTC. (2026). TrajMapQuick: Towards Fast Trajectory Map Analysis and Visualization (v1.0). Zenodo. https://doi.org/10.5281/zenodo.20681061" + Style.RESET_ALL)
+        print("Cite this as: " + Fore.BLUE + "Oluyemi WM, Adeniyi AT, Eze SC, et al (2026) TrajMapQuick: Toward Fast Molecular Dynamics Trajectory Map Analysis and Visualization (v{__version__}). Mol Inform 45:. https://doi.org/10.1002/minf.70069" + Style.RESET_ALL)
         print("")
