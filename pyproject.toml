@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=64", "wheel"]
+requires = ["setuptools>=64", "wheel", "setuptools_scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "tmquick"
-version = "1.0.7"
+dynamic =["version"]
 readme = "readme_pypi.md"
 description = "TrajMapQuick: Towards Fast Trajectory Map Analysis and Visualization"
 authors = [
@@ -39,3 +39,8 @@ DOI = "https://github.com/SHEDOOMTC/TrajMapQuick.git"
 
 [project.scripts]
 tmq = "tmq.cli:main"
+
+[tool.setuptools_scm]
+write_to = "tmq/_version.py"
+version_scheme = "guess-next-dev"
+local_scheme = "no-local-version"
