@@ -114,7 +114,7 @@ def main():
             "extracts a distance matrix from the CSV file and computes "
             "a shift value between a residue range over a specified frame.\n\n"
             "Example:\n"
-            "  tmq shift --traj traj.pdb --top top.parmtop --str 1 --resr 1-300 --resrs 110-125 --cent backbone --plot --out shift_output\n\n"
+            "  tmq shift --traj traj.pdb --top top.parmtop --str 1 --resr 1-300 --resrs 110-125 --cent backbone --out shift_output\n\n"
             "This will compute the shift of the backbone atoms, for residues 110-125, across the trajectory of a protein with residues 1-300, and will generate plots automatically."),
         formatter_class=argparse.RawTextHelpFormatter
     )
